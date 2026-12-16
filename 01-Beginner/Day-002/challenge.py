@@ -1,3 +1,6 @@
+# Build a calculator that accepts two numbers from a user 
+# and automatically performs four arithmetic operations
+
 print("===========================")
 print("Python Calculator")
 print("===========================")
