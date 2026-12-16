@@ -1,3 +1,6 @@
+## Create a program that calculates a restuarant bill, adds a tip and splits
+## the total among multiple people
+
 print("=========================================")
 print("RESTAURANT BILL CALCULATOR")
 print("=========================================")
