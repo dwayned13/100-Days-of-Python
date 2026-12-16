@@ -1,0 +1,8 @@
+print("==========================================")
+print("Name: Dwayne")
+print("Language: Python")
+print("Field: Cybersecurity")
+print("Goal Become an advanced developer")
+print("Challenge: 100 Days of Python")
+print("Progress: Day 1 of 100")
+print("==========================================")
